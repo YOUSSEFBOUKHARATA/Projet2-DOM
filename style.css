@@ -1,0 +1,16 @@
+.container{
+    text-align: center;
+    margin: 25px;
+}
+#color-box{
+    width: 250px;
+    height: 180px;
+    background-color: antiquewhite;
+
+}
+#change-color-btn{
+    color: white;
+    background-color: orange;
+    font-size: 18px;
+    padding: 15px;
+}
